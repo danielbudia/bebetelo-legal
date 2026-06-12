@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legal – BEBETELO</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #080808;
+      color: #ccc;
+      line-height: 1.7;
+    }
+    header {
+      background: #0d0d0d;
+      border-bottom: 1px solid #1a1a1a;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 28px;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: 6px;
+      color: #fff;
+    }
+    header h1 span { color: #7744ff; }
+    header p { color: #555; font-size: 12px; margin-top: 6px; letter-spacing: 2px; }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding: 20px 24px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      padding: 8px 18px;
+      border-radius: 20px;
+      border: 1px solid #222;
+      color: #888;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+    nav a:hover, nav a.active {
+      border-color: #7744ff;
+      color: #7744ff;
+      background: #7744ff11;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    section { display: none; }
+    section.active { display: block; }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .updated {
+      font-size: 11px;
+      color: #444;
+      margin-bottom: 36px;
+      letter-spacing: 1px;
+    }
+    h3 {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #7744ff;
+      margin-top: 32px;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    p { color: #888; font-size: 14px; margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    ul li { color: #888; font-size: 14px; margin-bottom: 4px; }
+    a { color: #6655ff; }
+
+    footer {
+      text-align: center;
+      padding: 40px 24px;
+      color: #333;
+      font-size: 11px;
+      letter-spacing: 2px;
+      border-top: 1px solid #111;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>BEBE<span>TELO</span></h1>
+  <p>INFORMACIÓN LEGAL</p>
+</header>
+
+<nav>
+  <a href="#" class="active" onclick="show('privacy', this)">Política de Privacidad</a>
+  <a href="#" onclick="show('terms', this)">Términos de Uso</a>
+  <a href="#" onclick="show('cookies', this)">Cookies y Publicidad</a>
+</nav>
+
+<div class="container">
+
+  <!-- ── POLÍTICA DE PRIVACIDAD ── -->
+  <section id="privacy" class="active">
+    <h2>Política de Privacidad</h2>
+    <p class="updated">Última actualización: junio de 2026</p>
+
+    <h3>1. Responsable</h3>
+    <p>Esta aplicación es desarrollada y mantenida por su autor individual. Para cualquier consulta: <a href="mailto:TU-EMAIL@ejemplo.com">TU-EMAIL@ejemplo.com</a></p>
+
+    <h3>2. Datos que recogemos</h3>
+    <p>Esta app <strong style="color:#fff">no recoge ningún dato personal</strong> directamente. No es necesario registrarse ni proporcionar ninguna información para usar la aplicación.</p>
+
+    <h3>3. Publicidad — Google AdMob</h3>
+    <p>Mostramos anuncios a través de Google AdMob (Google LLC). AdMob puede recopilar y tratar los siguientes datos de forma automática:</p>
+    <ul>
+      <li>Identificador de publicidad del dispositivo (IDFA / GAID)</li>
+      <li>Dirección IP aproximada</li>
+      <li>Información técnica del dispositivo (modelo, SO, idioma)</li>
+      <li>Datos de interacción con los anuncios</li>
+    </ul>
+    <p>Este tratamiento lo realiza Google bajo su propia política de privacidad: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+    <p>Puedes desactivar los anuncios personalizados en:</p>
+    <ul>
+      <li><strong style="color:#ccc">Android:</strong> Ajustes → Google → Anuncios → Inhabilitar personalización</li>
+      <li><strong style="color:#ccc">iOS:</strong> Ajustes → Privacidad y seguridad → Publicidad de Apple → Limitar seguimiento</li>
+    </ul>
+
+    <h3>4. Base legal (RGPD)</h3>
+    <p>El tratamiento de datos por parte de AdMob se realiza bajo el interés legítimo y/o consentimiento del usuario conforme al Reglamento General de Protección de Datos (RGPD / GDPR) de la UE.</p>
+
+    <h3>5. Transferencias internacionales</h3>
+    <p>Google LLC está establecida en EE.UU. Las transferencias de datos están amparadas por las garantías adecuadas establecidas por Google bajo el marco EU-US Data Privacy Framework.</p>
+
+    <h3>6. Menores de edad</h3>
+    <p>Esta aplicación está dirigida exclusivamente a mayores de 18 años. No recopilamos intencionadamente datos de menores. Si detectamos que un menor ha proporcionado datos, los eliminaremos.</p>
+
+    <h3>7. Derechos del usuario</h3>
+    <p>Conforme al RGPD, puedes ejercer tus derechos de acceso, rectificación, supresión, oposición y portabilidad contactando en: <a href="mailto:TU-EMAIL@ejemplo.com">TU-EMAIL@ejemplo.com</a></p>
+    <p>También puedes reclamar ante la Agencia Española de Protección de Datos: <a href="https://www.aepd.es" target="_blank">aepd.es</a></p>
+
+    <h3>8. Cambios en esta política</h3>
+    <p>Cualquier actualización se publicará en esta página con la fecha correspondiente.</p>
+  </section>
+
+  <!-- ── TÉRMINOS DE USO ── -->
+  <section id="terms">
+    <h2>Términos de Uso</h2>
+    <p class="updated">Última actualización: junio de 2026</p>
+
+    <h3>1. Aceptación</h3>
+    <p>El uso de esta aplicación implica la aceptación de estos términos. Si no estás de acuerdo, por favor desinstala la app.</p>
+
+    <h3>2. Edad mínima</h3>
+    <p>Esta aplicación está diseñada exclusivamente para mayores de 18 años. Queda prohibido su uso por menores de edad. El usuario declara ser mayor de 18 años al confirmar el acceso.</p>
+
+    <h3>3. Uso responsable del alcohol</h3>
+    <p>BEBETELO es una aplicación de entretenimiento. No fomentamos el consumo irresponsable de alcohol. El usuario es el único responsable de su consumo. Recuerda:</p>
+    <ul>
+      <li>No conduzcas tras consumir alcohol</li>
+      <li>Respeta tus límites y los de los demás</li>
+      <li>El consumo excesivo de alcohol es perjudicial para la salud</li>
+    </ul>
+
+    <h3>4. Propiedad intelectual</h3>
+    <p>Todos los contenidos de la app (diseño, textos, lógica de juego) son propiedad del desarrollador. Queda prohibida su reproducción o distribución sin autorización expresa.</p>
+
+    <h3>5. Limitación de responsabilidad</h3>
+    <p>El desarrollador no se hace responsable de los daños derivados del uso de la aplicación, incluyendo los relacionados con el consumo de bebidas alcohólicas durante el juego.</p>
+
+    <h3>6. Disponibilidad</h3>
+    <p>No garantizamos la disponibilidad continua de la app. Podemos suspender, modificar o discontinuar el servicio en cualquier momento sin previo aviso.</p>
+
+    <h3>7. Legislación aplicable</h3>
+    <p>Estos términos se rigen por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales de España.</p>
+
+    <h3>8. Contacto</h3>
+    <p><a href="mailto:TU-EMAIL@ejemplo.com">TU-EMAIL@ejemplo.com</a></p>
+  </section>
+
+  <!-- ── COOKIES Y PUBLICIDAD ── -->
+  <section id="cookies">
+    <h2>Cookies y Publicidad</h2>
+    <p class="updated">Última actualización: junio de 2026</p>
+
+    <h3>¿Usa la app cookies?</h3>
+    <p>Esta aplicación móvil no utiliza cookies propias. Al ser una app nativa (no una web), no aplica la normativa de cookies de forma directa.</p>
+
+    <h3>Tecnologías similares — AdMob</h3>
+    <p>Google AdMob utiliza identificadores de dispositivo (equivalentes funcionales a las cookies en apps móviles) para mostrar publicidad relevante. Estos identificadores son:</p>
+    <ul>
+      <li><strong style="color:#ccc">IDFA</strong> (Identifier for Advertisers) en iOS</li>
+      <li><strong style="color:#ccc">GAID</strong> (Google Advertising ID) en Android</li>
+    </ul>
+
+    <h3>Control de la publicidad personalizada</h3>
+    <p>En iOS, la app solicita permiso mediante el diálogo oficial de Apple (ATT — App Tracking Transparency) antes de acceder al IDFA. Puedes rechazar el seguimiento sin que afecte al funcionamiento de la app.</p>
+    <p>En Android puedes gestionar tu ID de publicidad desde Ajustes → Google → Anuncios.</p>
+
+    <h3>Más información</h3>
+    <p>Política de publicidad de Google: <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></p>
+    <p>Centro de privacidad de Google: <a href="https://safety.google/privacy/" target="_blank">safety.google/privacy</a></p>
+  </section>
+
+</div>
+
+<footer>
+  BEBETELO © 2026 · <a href="mailto:TU-EMAIL@ejemplo.com" style="color:#333">TU-EMAIL@ejemplo.com</a>
+</footer>
+
+<script>
+  function show(id, el) {
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    el.classList.add('active');
+    return false;
+  }
+</script>
+
+</body>
+</html>
